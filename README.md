@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GUCM640112MMCZRR001
+GUCM640112MMCZRR00
